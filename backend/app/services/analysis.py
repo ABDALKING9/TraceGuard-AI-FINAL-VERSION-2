@@ -9,25 +9,29 @@ RISK_THRESHOLDS = {"Low": 25, "Moderate": 50, "Elevated": 75}
 
 # Deliberately broad illustrative indicators; context and benign exclusions are applied.
 RULES = [
-    ("transaction_language", re.compile(r"\b(order|orders|available for sale|price list|payment)\b", re.I), 18,
+    ("transaction_language", re.compile(r"\b(order|orders|available for sale|price list|payment|buy|sell|for sale)\b", re.I), 18,
      "Transactional wording appears in the record."),
-    ("supply_language", re.compile(r"\b(supply|wholesale|delivery|drop off|dispatch)\b", re.I), 18,
+    ("supply_language", re.compile(r"\b(supply|wholesale|delivery|drop off|dispatch|ship|shipping|deliver)\b", re.I), 18,
      "Supply or delivery wording appears in the record."),
-    ("quantity_language", re.compile(r"\b(\d+\s?(g|kg|grams|ounces|packs|units))\b", re.I), 10,
+    ("quantity_language", re.compile(r"\b(\d+\s?(g|kg|grams|ounces|oz|lbs|lb|packs|units|pieces))\b", re.I), 10,
      "A quantity-like expression appears in the record."),
     ("coded_context", re.compile(r"\b(menu|catalogue|catalog|dm for details)\b", re.I), 8,
      "Promotional or private-contact wording appears in the record."),
-    ("contact_handoff", re.compile(r"\b(text me|dm me|call me|reach me|message me)\b", re.I), 20,
+    ("contact_handoff", re.compile(r"\b(text me|dm me|call me|reach me|message me|txt me|pm me)\b", re.I), 20,
      "A direct contact-handoff instruction appears in the record."),
-    ("payment_method", re.compile(r"\b(crypto|cryptocurrency|bitcoin|wire transfer|gift cards|gift card)\b", re.I), 25,
+    ("payment_method", re.compile(r"\b(crypto|cryptocurrency|bitcoin|btc|eth|ethereum|wire transfer|gift cards|gift card|venmo|cashapp|zelle)\b", re.I), 25,
      "A payment-method reference appears in the record."),
-    ("shipping_destination", re.compile(r"\b(ship to|shipping to|deliver to|postcode|zip code)\b", re.I), 15,
+    ("shipping_destination", re.compile(r"\b(ship to|shipping to|deliver to|postcode|zip code|zip)\b", re.I), 15,
      "A shipping or delivery-destination reference appears in the record."),
 ]
 BENIGN_CONTEXT = re.compile(
     r"\b(anti-drug|drug prevention|recovery|rehabilitation|prescription|pharmacy|"
-    r"medical research|public health|news report|fictional example|not selling)\b", re.I
+    r"medical research|public health|news report|fictional example|not selling|"
+    r"volunteer|volunteers|community garden|book club|library|school|donation|"
+    r"awareness campaign|support group|counsel|rehab)\b", re.I
 )
+
+EMOJI_PATTERN = re.compile(r'[\U0001F600-\U0001F64F\U0001F300-\U0001F5FF\U0001F680-\U0001F6FF\U0001F1E0-\U0001F1FF\u2600-\u26FF\u2700-\u27BF]', flags=re.UNICODE)
 
 def classify_score(score: int) -> str:
     if score < RISK_THRESHOLDS["Low"]:
@@ -49,6 +53,8 @@ def analyze_text(text: str) -> dict:
     score = 0
     if benign:
         explanations.append("Benign-context language detected; indicator contribution reduced.")
+    if EMOJI_PATTERN.search(normalized):
+        explanations.append("Emoji/emoticon content detected and included in context normalization.")
     for rule_id, pattern, weight, explanation in RULES:
         if pattern.search(normalized):
             matches.append({"id": rule_id, "label": rule_id.replace("_", " ").title(), "weight": weight})

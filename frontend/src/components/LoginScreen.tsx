@@ -1,11 +1,10 @@
 import { useState, type FormEvent } from "react";
-import { AlertTriangle, LoaderCircle, ShieldCheck } from "lucide-react";
+import { LoaderCircle, ShieldCheck } from "lucide-react";
 
 export function LoginScreen({
   onSubmit,
   demoEmail,
   demoPassword,
-  backendHint,
 }: {
   onSubmit: (email: string, password: string) => Promise<void>;
   demoEmail: string;
@@ -34,22 +33,12 @@ export function LoginScreen({
     <div className="login-screen">
       <div className="login-card">
         <div className="login-brand">
-          <div className="brand-mark">
-            <ShieldCheck size={23} />
-          </div>
-          <div>
-            <strong>TraceGuard</strong>
-            <span>AI ANALYST WORKSPACE</span>
-          </div>
+          <img src="/assets/traceguard-logo.png" alt="TraceGuard AI" style={{ height: 96, width: "auto", objectFit: "contain", display: "block", margin: "0 0 1.5rem 0" }} />
         </div>
-        <h1>Sign in to the workspace</h1>
-        <p className="login-subtitle">
-          Local demonstration session. All data is synthetic and stays on this machine.
-        </p>
+        <h2>Sign in</h2>
 
         {error ? (
           <div className="alert error" role="alert" data-testid="login-error">
-            <AlertTriangle size={18} />
             <p>{error}</p>
           </div>
         ) : null}
@@ -82,18 +71,10 @@ export function LoginScreen({
           />
 
           <button className="primary-button full-button" type="submit" disabled={busy}>
-            {busy ? <LoaderCircle size={16} className="spin" /> : <ShieldCheck size={16} />}
+            {busy ? <LoaderCircle size={16} className="spin" /> : null}
             {busy ? "Signing in..." : "Sign in"}
           </button>
         </form>
-
-        <div className="login-hint">
-          <strong>Demonstration credentials</strong>
-          <span>
-            {demoEmail} · {demoPassword}
-          </span>
-          <small>{backendHint}</small>
-        </div>
       </div>
     </div>
   );

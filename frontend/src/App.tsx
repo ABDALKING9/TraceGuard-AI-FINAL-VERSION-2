@@ -71,7 +71,7 @@ function Workspace() {
           apiFetch<ActivityResponse>(`/api/v1/dashboard/activity?interval=${interval}`),
           apiFetch<CaseItem[]>("/api/v1/cases"),
           apiFetch<GraphData>("/api/v1/graph"),
-          apiFetch<RecordsResponse>("/api/v1/records?page_size=8&sort=created_desc"),
+          apiFetch<RecordsResponse>("/api/v1/records?page_size=8&sort=id_desc"),
           fetchMeta(),
         ]);
         setSummary(summaryData);
@@ -119,6 +119,7 @@ function Workspace() {
       setToast(`Analysis saved for record #${recordId} (${engine} engine).`);
     } catch (e) {
       setError(e instanceof Error ? e.message : String(e));
+      throw e;
     }
   }
 
@@ -236,11 +237,9 @@ function Workspace() {
     <div className="app-shell">
       <aside className="sidebar">
         <div className="brand">
-          <div className="brand-mark">
-            <ShieldCheck size={23} />
-          </div>
+          <img src="/assets/traceguard-icon.png" alt="TraceGuard AI" style={{ height: 32, width: "auto", objectFit: "contain" }} />
           <div>
-            <strong>TraceGuard</strong>
+            <strong>TRACEGUARD AI</strong>
             <span>AI ANALYST WORKSPACE</span>
           </div>
         </div>
@@ -256,13 +255,6 @@ function Workspace() {
             {item.label}
           </button>
         ))}
-        <div className="sidebar-bottom">
-          <div className="offline-dot" />
-          <div>
-            <strong>Offline demo mode</strong>
-            <span>Local synthetic dataset</span>
-          </div>
-        </div>
       </aside>
 
       <main className="main">
@@ -271,9 +263,6 @@ function Workspace() {
             Workspace <span>/</span> {page}
           </div>
           <div className="top-actions">
-            <span className="demo-badge">
-              <span /> Synthetic Data — Offline Demo
-            </span>
             <span className="session-badge" data-testid="session-user">
               <User size={13} /> {session.email ?? "operator"}
             </span>
@@ -365,9 +354,6 @@ function Workspace() {
           </Suspense>
         </div>
 
-        <footer>
-          TRACEGUARD AI <span>Academic MVP · Local-first · Synthetic data only</span>
-        </footer>
       </main>
 
       <RecordDrawer

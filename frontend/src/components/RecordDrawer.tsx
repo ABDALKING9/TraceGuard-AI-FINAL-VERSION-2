@@ -114,14 +114,19 @@ export function RecordDrawer({
       setNoteError("Please enter a note before saving.");
       return;
     }
-    if (!caseId) {
+    let targetCaseId = caseId;
+    if (!targetCaseId && cases && cases.length > 0) {
+      targetCaseId = String(cases[0].id);
+      setCaseId(targetCaseId);
+    }
+    if (!targetCaseId) {
       setNoteError("Please select a case before saving a note.");
       return;
     }
     setNoteError("");
     setBusy(true);
     try {
-      await onAddNote(Number(caseId), current.id, noteText.trim());
+      await onAddNote(Number(targetCaseId), current.id, noteText.trim());
       setNoteText("");
       setCaseId("");
     } catch (e) {
@@ -184,12 +189,6 @@ export function RecordDrawer({
           ) : null}
           <RiskBadge category={category} />
         </div>
-        <h5>Matched indicators</h5>
-        {indicators.length ? (
-          indicators.map((ind) => indicatorRow(ind, isMl))
-        ) : (
-          <p className="muted">No indicators matched.</p>
-        )}
         {isMl && positiveFeatures && positiveFeatures.length ? (
           <>
             <h5>Features supporting this prediction</h5>
@@ -493,7 +492,7 @@ export function RecordDrawer({
           <button
             className="secondary-button"
             onClick={() => void saveNote()}
-            disabled={busy || !caseId || !noteText.trim()}
+            disabled={busy || !noteText.trim()}
           >
             Save note
           </button>

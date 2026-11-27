@@ -88,3 +88,11 @@ npm run test:e2e  # headless Chrome end-to-end suite
 
 ## Important
 This is an academic prototype, not a validated detection system. Scores are heuristic review-priority indicators, not probabilities or evidence of guilt. Do not use real personal data.
+
+
+## run 
+cd "C:\Abdal Projects\TraceGuard_AI_Executor_Package"
+.venv\Scripts\python.exe -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000 --reload
+
+cd "C:\Abdal Projects\TraceGuard_AI_Executor_Package\frontend"
+npm run dev

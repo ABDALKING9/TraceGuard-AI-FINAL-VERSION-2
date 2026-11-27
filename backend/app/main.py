@@ -35,6 +35,8 @@ from .services.ml_analysis import (
     classify_score as classify_score_ml,
     encode_analysis as encode_analysis_ml,
     get_cached_metrics as get_ml_metrics,
+    get_independent_eval_metrics as get_ml_independent_eval,
+    get_group_aware_eval as get_ml_group_aware,
 )
 from .data.ml_training_data import TRAINING_VERSION
 
@@ -176,6 +178,8 @@ def session_info(session: dict = Depends(require_session)):
 def model_info():
     """Public metadata about the offline ML classifier (distinct from the rule engine)."""
     metrics = get_ml_metrics()
+    independent_eval = get_ml_independent_eval()
+    group_aware_eval = get_ml_group_aware()
     return {
         "engine_version": ML_ENGINE_VERSION,
         "engine_type": "offline_ml",
@@ -183,6 +187,8 @@ def model_info():
         "data_mode": "synthetic_offline",
         "training_version": TRAINING_VERSION,
         "metrics": metrics,
+        "independent_evaluation": independent_eval,
+        "group_aware_evaluation": group_aware_eval,
         "methodology_principle": (
             "The ML classifier is a synthetic-data offline demonstration. TF-IDF vectorization "
             "plus LogisticRegression produces a predicted-class probability output (confidence-like "
@@ -196,6 +202,8 @@ def model_info():
 def meta():
     """Public metadata describing the synthetic data mode and the risk vocabulary."""
     ml_metrics = get_ml_metrics()
+    independent_eval = get_ml_independent_eval()
+    group_aware_eval = get_ml_group_aware()
     return {
         "app": "TraceGuard AI",
         "version": app.version,
@@ -205,6 +213,8 @@ def meta():
         "risk_categories": RISK_CATEGORIES,
         "risk_thresholds": RISK_THRESHOLDS,
         "ml_metrics": ml_metrics,
+        "independent_evaluation": independent_eval,
+        "group_aware_evaluation": group_aware_eval,
         "methodology_principle": (
             "TraceGuard AI is a synthetic-data research demonstration. Rule-based scores "
             "rank records for human review; a score is not a probability and never evidence "
@@ -349,7 +359,7 @@ def list_records(
     date_from: date | None = None,
     date_to: date | None = None,
     page: int = Query(1, ge=1),
-    page_size: int = Query(20, ge=1, le=200),
+    page_size: int = Query(20, ge=1, le=1000),
     sort: str = Query("id_asc", pattern="^(id_asc|id_desc|created_desc|created_asc)$"),
     db: Session = Depends(get_db),
 ):

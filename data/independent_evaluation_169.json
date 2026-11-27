@@ -1,0 +1,1692 @@
+[
+  {
+    "record_id": 332,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Community garden volunteers planted herb beds this morning.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 333,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Hey guys new batch available for shipping to postcode dm me for details",
+    "label": 0,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 334,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Blood donation drive thank you note to all volunteers.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 335,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "crypto payment available for 20 packs shipping to postcode",
+    "label": 1,
+    "category": "clearly_suspicious",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 336,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "The news report discusses crypto regulation and financial enforcement policy.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 337,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Neighbourhood book club meets first Thursday each month.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 338,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Sourdough starter photo first successful loaf.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 339,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "brb gonna b at the garden meetup ttyl",
+    "label": 0,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 340,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "icymi community clean-up was awesome",
+    "label": 1,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 341,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "community garden meetup this saturday bring gloves and water bottles",
+    "label": 1,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 342,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "gift card option drop off point orders price list",
+    "label": 1,
+    "category": "clearly_suspicious",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 343,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "crypto payment accepted 20 packs gift card drop off point reach me call me",
+    "label": 1,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 344,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Sunrise over harbour fishing boats still returning.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 345,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Medical research paper mentions supply chains and payment processing in clinical trials.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 346,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Is this crypto payment available for real or a scam warning sign?",
+    "label": 1,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 347,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Choir rehearsal moved to community hall reminder.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 348,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "sorry i meant the other address, not selling anything here just a question",
+    "label": 0,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 349,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "omw to library book club see u there",
+    "label": 0,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 350,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "wholesale supply 40 units dispatch window payment details bitcoin",
+    "label": 0,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 351,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Pharmacy inventory tracks packs of medication and delivery schedules.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 352,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Cat claimed warmest cushion in the house again.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 353,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "library book club reading challenge summer program",
+    "label": 0,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 354,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Trail notes from weekend walk pine reserve.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 355,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "sourdough starter so good rn",
+    "label": 1,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 356,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Community event catalogue lists delivery times for the charity food drive.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 357,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Anti-drug campaign uses the phrase available for help, not available for sale.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 358,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Repair cafe library open Sunday afternoons.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 359,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Wholesale supply dispatch payment details or fake offer?",
+    "label": 0,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 360,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Evening light on the old stone bridge.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 361,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Gift card orders price list drop off legitimate or not?",
+    "label": 0,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 362,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Journalists investigate the supply chain of legitimate pharmaceutical products.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 363,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Public health researchers publish findings on drug prevention programs.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 364,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Counselors provide support for addiction recovery and mental health.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 365,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "bitcoin reach me call me text me delivery schedule",
+    "label": 1,
+    "category": "clearly_suspicious",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 366,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "School play portrays the consequences of substance abuse fictionally.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 367,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "anti-drug awareness campaign volunteers needed students seek support recovery",
+    "label": 1,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 368,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Medical students learn about prescription drug safety in a classroom setting.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 369,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "hbr the choir moved to community hall",
+    "label": 0,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 370,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "wholesale supply 40 packs dispatch window payment details",
+    "label": 1,
+    "category": "clearly_suspicious",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 371,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Anti-drug awareness volunteers present at the high school assembly.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 372,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Local school announces summer reading challenge.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 373,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Public health awareness anti-drug campaign recovery support.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 374,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "ttyl going to football practice later",
+    "label": 0,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 375,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "catalogue of orders 25 units crypto gift card drop off",
+    "label": 1,
+    "category": "clearly_suspicious",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 376,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Community health workers discuss rehabilitation resources for recovering patients.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 377,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "idk about that news report fictional example",
+    "label": 0,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 378,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Prescription safety advice licensed pharmacist consultation.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 379,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "available for sale bitcoin shipping to depot delivery",
+    "label": 1,
+    "category": "clearly_suspicious",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 380,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Bitcoin reach me call me text me delivery schedule - suspicious?",
+    "label": 0,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 381,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Pharmacists counsel patients about safe medication use and side effects.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 382,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Medical research public health study findings.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 383,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Catalogue crypto gift card orders delivery shipping - what is this?",
+    "label": 1,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 384,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Available for sale bitcoin shipping to depot delivery - concerning?",
+    "label": 1,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 385,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Menu orders grams price list call me text me - possibly illicit?",
+    "label": 0,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 386,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "A fictional novel describes a detective investigating a smuggling ring.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 387,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Library reading challenge summer program for students.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 388,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Community garden volunteers replanted shared herb beds Saturday.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 389,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "available for sale bitcoin shipping to depot delivery",
+    "label": 0,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 390,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "omg anti-drug campaign was so important",
+    "label": 1,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 391,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "photography club catalogue meeting this week fictional community event",
+    "label": 0,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 392,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Wholesale orders dispatch gift card packs reach me - red flag?",
+    "label": 1,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 393,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "News report fictional example not selling anything.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 394,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "gift card option drop off orders price list crypto text me",
+    "label": 0,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 395,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Blood donation drive thank you note to all volunteers.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 396,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Crypto price list supply payment packs shipping to studio - worry?",
+    "label": 1,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 397,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "weekend football practice campus ground friends park",
+    "label": 0,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 398,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "btw community garden herb beds replanted",
+    "label": 0,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 399,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "photography club catalogue meeting fictional",
+    "label": 0,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 400,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "reach me call me text me delivery schedule bitcoin",
+    "label": 0,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 401,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Delivery text me bitcoin catalogue payment drop off - investigate?",
+    "label": 0,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 402,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "menu orders 60 grams price list call me text me",
+    "label": 1,
+    "category": "clearly_suspicious",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 403,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "sunset vibes with friends park evening",
+    "label": 1,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 404,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Neighbourhood book club meets first Thursday each month.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 405,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "public health talk was great community health",
+    "label": 1,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 406,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Photo of sourdough starter first successful loaf.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 407,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "omw to the drop off point gift card orders 30 units dispatch call me",
+    "label": 0,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 408,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "wholesale orders dispatch gift card 10 packs reach me",
+    "label": 1,
+    "category": "clearly_suspicious",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 409,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Gift card orders units dispatch call me shipping - report?",
+    "label": 1,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 410,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "crypto price list supply payment 15 packs shipping to studio",
+    "label": 1,
+    "category": "clearly_suspicious",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 411,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Bitcoin wholesale packs reach me payment delivery - alert?",
+    "label": 1,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 412,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Sunrise over harbour fishing boats still returning.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 413,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Choir rehearsal moved to community hall reminder.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 414,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Community clean-up event photo caption.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 415,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "anti-drug awareness poster students support",
+    "label": 0,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 416,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Anti-drug awareness campaign prevention education.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 417,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Cat claimed warmest cushion house again.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 418,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "donated food community kitchen",
+    "label": 0,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 419,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Catalogue drop off crypto gift card orders price list - flag?",
+    "label": 0,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 420,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Trail notes weekend walk pine reserve.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 421,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "delivery text me bitcoin catalogue payment drop off",
+    "label": 1,
+    "category": "clearly_suspicious",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 422,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "weekend football campus ground friends",
+    "label": 0,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 423,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "rain running down library window quiet photograph",
+    "label": 0,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 424,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Shipping to hub supply units text me dispatch - concerning?",
+    "label": 1,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 425,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Repair cafe library open Sunday afternoons.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 426,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "gift card orders 30 units dispatch call me shipping",
+    "label": 1,
+    "category": "clearly_suspicious",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 427,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "bitcoin wholesale 20 packs reach me payment delivery",
+    "label": 1,
+    "category": "clearly_suspicious",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 428,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Thank-you note volunteers blood donation drive.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 429,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Evening light old stone bridge.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 430,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Local school announces summer reading challenge.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 431,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "commmunity garden volunnteers replanted herbb beds",
+    "label": 0,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 432,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "School assignment fictional order delivery scenario.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 433,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "bitcoin reach me call me text me delivery schedule",
+    "label": 1,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 434,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Photography club catalogue club meeting.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 435,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "librry book club meetss first thursday month",
+    "label": 0,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 436,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "community clean-up photo caption fictional",
+    "label": 0,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 437,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Medical research treatment recovery resources.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 438,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "wholesale supply forty packs dispatch window payment details",
+    "label": 1,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 439,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "catalogue drop off crypto gift card orders price list",
+    "label": 1,
+    "category": "clearly_suspicious",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 440,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Orders crypto call me packs gift card price list - suspicious?",
+    "label": 1,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 441,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Wholesale price list bitcoin delivery shipping to depot - worry?",
+    "label": 1,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 442,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "sourdough starter first successfull loaf photo",
+    "label": 1,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 443,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Public health awareness anti-drug campaign recovery support.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 444,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Prescription safety advice licensed pharmacist consultation.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 445,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "medical students learn prescription drug safety classroom setting",
+    "label": 1,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 446,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "trail nootes weekend walk pine reservee",
+    "label": 0,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 447,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Medical research public health study findings.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 448,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "News report fictional example not selling anything.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 449,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "catalogue of orders twenty five units crypto gift card drop off",
+    "label": 0,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 450,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Community clean-up event photo caption.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 451,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Anti-drug awareness campaign prevention education.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 452,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Drop off dispatch gift card crypto orders packs - investigate?",
+    "label": 0,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 453,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Benign caption sunset friends park.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 454,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "pharmacy inventory tracks packs of medication delivery schedules",
+    "label": 0,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 455,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "repair cafee library open sunday afternoons",
+    "label": 0,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 456,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Community channel public health talk announcement.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 457,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Catalogue supply payment text me units shipping - report?",
+    "label": 0,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 458,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "availble for sale bitcoinn shipping to depot deliveryyy",
+    "label": 0,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 459,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Anti-drug poster encourage students seek support.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 460,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Donated food community kitchen community garden.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 461,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "School assignment fictional order delivery scenario.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 462,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "wholesale suply 40 packs dispatch window payment detals",
+    "label": 1,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 463,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "gift card option drop off point orders pricelist crypto",
+    "label": 1,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 464,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "crypto payment available for twenty units shipping to postcode",
+    "label": 1,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 465,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Bitcoin reach me drop off delivery price list gift card - alert?",
+    "label": 1,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 466,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "shipping to hub supply 40 units text me dispatch",
+    "label": 1,
+    "category": "clearly_suspicious",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 467,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Orders shipping to studio crypto dispatch packs call me - flag?",
+    "label": 0,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 468,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Price list wholesale supply gift card packs text me - concerning?",
+    "label": 0,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 469,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "orders crypto call me 12 packs gift card price list",
+    "label": 1,
+    "category": "clearly_suspicious",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 470,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "bitcoin reach me call me text me delivery schedul",
+    "label": 0,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 471,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "anti-drug poster encourage students seek support",
+    "label": 0,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 472,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Bitcoin catalogue orders delivery shipping to office - suspicious?",
+    "label": 1,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 473,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Crypto payment drop off call me supply packs - worry?",
+    "label": 1,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 474,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "news report discusses crypto regulation financial enforcement policy",
+    "label": 0,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 475,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Photography club catalogue club meeting.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 476,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "catalogue of orders 25 units crypto gift card dropoff",
+    "label": 0,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 477,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Medical research treatment recovery resources.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 478,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Orders dispatch bitcoin shipping to unit gift card - investigate?",
+    "label": 0,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 479,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Gift card price list text me wholesale delivery dispatch - report?",
+    "label": 0,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 480,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "wholesale price list bitcoin delivery shipping to depot",
+    "label": 1,
+    "category": "clearly_suspicious",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 481,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "drop off dispatch gift card crypto orders 8 packs",
+    "label": 1,
+    "category": "clearly_suspicious",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 482,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "available for sale bitcoin shipping to depot delivery",
+    "label": 0,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 483,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "catalogue supply payment text me 25 units shipping",
+    "label": 1,
+    "category": "clearly_suspicious",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 484,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Benign caption sunset friends park.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 485,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "sunset with friends at the park evening light beautiful",
+    "label": 0,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 486,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "Bitcoin reach me call me orders packs shipping - alert?",
+    "label": 0,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 487,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Payment catalogue supply drop off crypto gift card - flag?",
+    "label": 0,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 488,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Shipping to depot orders delivery call me bitcoin - concerning?",
+    "label": 0,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 489,
+    "platform_id": 1,
+    "platform": "Telegram",
+    "content_text": "Community channel public health talk announcement.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 490,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "available for sale bitcoin shipping to depot delivery",
+    "label": 0,
+    "category": "emoji",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 491,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Weekend football practice campus ground.",
+    "label": 0,
+    "category": "clearly_benign",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 492,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "crypto payment available for twenty units shipping to postcode",
+    "label": 0,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 493,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Anti-drug poster encourage students seek support.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 494,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Price list gift card text me supply packs dispatch - suspicious?",
+    "label": 1,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 495,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Crypto orders drop off shipping to hub payment delivery - worry?",
+    "label": 1,
+    "category": "ambiguous",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 496,
+    "platform_id": 2,
+    "platform": "WhatsApp",
+    "content_text": "gift card option at drop off point orders and price list",
+    "label": 0,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 497,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "bitcoin reach me drop off delivery price list gift card",
+    "label": 1,
+    "category": "clearly_suspicious",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 498,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "bitcoin reach me call me text me delivery schedule",
+    "label": 0,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 499,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "wholesale supply forty packs dispatch window payment details",
+    "label": 0,
+    "category": "slang_spelling",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  },
+  {
+    "record_id": 500,
+    "platform_id": 3,
+    "platform": "Instagram",
+    "content_text": "Donated food community kitchen community garden.",
+    "label": 0,
+    "category": "benign_misleading",
+    "dataset_version": "independent_eval_v1",
+    "independence_status": "independent"
+  }
+]

@@ -1,0 +1,374 @@
+{
+  "top_suspicious_features": [
+    {
+      "feature": "drop",
+      "weight": 1.6756
+    },
+    {
+      "feature": "shipping",
+      "weight": 1.5624
+    },
+    {
+      "feature": "card",
+      "weight": 1.5534
+    },
+    {
+      "feature": "gift",
+      "weight": 1.5534
+    },
+    {
+      "feature": "gift card",
+      "weight": 1.5534
+    },
+    {
+      "feature": "orders",
+      "weight": 1.5415
+    },
+    {
+      "feature": "supply",
+      "weight": 1.3151
+    },
+    {
+      "feature": "payment",
+      "weight": 1.1741
+    },
+    {
+      "feature": "crypto",
+      "weight": 1.1693
+    },
+    {
+      "feature": "bitcoin",
+      "weight": 1.1436
+    },
+    {
+      "feature": "text",
+      "weight": 1.1296
+    },
+    {
+      "feature": "delivery",
+      "weight": 1.058
+    },
+    {
+      "feature": "catalogue",
+      "weight": 1.0387
+    },
+    {
+      "feature": "list",
+      "weight": 0.9584
+    },
+    {
+      "feature": "price",
+      "weight": 0.9584
+    },
+    {
+      "feature": "price list",
+      "weight": 0.9584
+    },
+    {
+      "feature": "dispatch",
+      "weight": 0.944
+    },
+    {
+      "feature": "packs",
+      "weight": 0.7453
+    },
+    {
+      "feature": "card drop",
+      "weight": 0.6126
+    },
+    {
+      "feature": "drop gift",
+      "weight": 0.6097
+    }
+  ],
+  "top_benign_features": [
+    {
+      "feature": "community",
+      "weight": -1.0738
+    },
+    {
+      "feature": "fictional",
+      "weight": -0.6403
+    },
+    {
+      "feature": "library",
+      "weight": -0.5887
+    },
+    {
+      "feature": "photograph",
+      "weight": -0.5396
+    },
+    {
+      "feature": "club",
+      "weight": -0.5311
+    },
+    {
+      "feature": "health",
+      "weight": -0.5004
+    },
+    {
+      "feature": "awareness",
+      "weight": -0.4978
+    },
+    {
+      "feature": "photo",
+      "weight": -0.497
+    },
+    {
+      "feature": "neighbourhood",
+      "weight": -0.4726
+    },
+    {
+      "feature": "safety",
+      "weight": -0.4422
+    },
+    {
+      "feature": "public",
+      "weight": -0.4173
+    },
+    {
+      "feature": "cushion",
+      "weight": -0.4164
+    },
+    {
+      "feature": "reading",
+      "weight": -0.4039
+    },
+    {
+      "feature": "book",
+      "weight": -0.3972
+    },
+    {
+      "feature": "school",
+      "weight": -0.3953
+    },
+    {
+      "feature": "weekend",
+      "weight": -0.385
+    },
+    {
+      "feature": "support",
+      "weight": -0.3759
+    },
+    {
+      "feature": "caption",
+      "weight": -0.366
+    },
+    {
+      "feature": "resources",
+      "weight": -0.3653
+    },
+    {
+      "feature": "anti",
+      "weight": -0.3586
+    }
+  ],
+  "class_distribution": {
+    "1": 121,
+    "0": 71
+  },
+  "suspicious_only_words": [
+    "10",
+    "12",
+    "15",
+    "20",
+    "25",
+    "30",
+    "40",
+    "5",
+    "60",
+    "8",
+    "available",
+    "bitcoin",
+    "call",
+    "card",
+    "crypto",
+    "depot",
+    "details",
+    "dispatch",
+    "drop",
+    "for",
+    "gift",
+    "grams",
+    "hub",
+    "list",
+    "me",
+    "menu",
+    "off",
+    "office",
+    "option",
+    "orders",
+    "packs",
+    "payment",
+    "point",
+    "postcode",
+    "price",
+    "reach",
+    "sale",
+    "shipping",
+    "station",
+    "studio",
+    "supply",
+    "text",
+    "unit",
+    "units",
+    "wholesale"
+  ],
+  "benign_only_words": [
+    "advice",
+    "afternoons",
+    "again",
+    "announcement",
+    "announces",
+    "anti-drug",
+    "anything",
+    "assignment",
+    "awareness",
+    "beds",
+    "benign",
+    "blood",
+    "boats",
+    "book",
+    "bridge",
+    "cafe",
+    "campaign",
+    "campus",
+    "caption",
+    "cat",
+    "challenge",
+    "channel",
+    "choir",
+    "claimed",
+    "classroom",
+    "clean",
+    "clean-up",
+    "club",
+    "community",
+    "consultation",
+    "cushion",
+    "donated",
+    "donation",
+    "down",
+    "drive",
+    "each",
+    "education",
+    "encourage",
+    "evening",
+    "event",
+    "example",
+    "exercise",
+    "fiction",
+    "fictional",
+    "findings",
+    "first",
+    "fishing",
+    "food",
+    "football",
+    "friends",
+    "garden",
+    "gardening",
+    "ground",
+    "hall",
+    "harbour",
+    "health",
+    "herb",
+    "house",
+    "kitchen",
+    "library",
+    "licensed",
+    "light",
+    "loaf",
+    "local",
+    "medical",
+    "meeting",
+    "meets",
+    "month",
+    "monthly",
+    "moved",
+    "nature",
+    "neighbourhood",
+    "news",
+    "not",
+    "note",
+    "notes",
+    "old",
+    "open",
+    "order",
+    "over",
+    "park",
+    "pharmacist",
+    "photo",
+    "photograph",
+    "photography",
+    "pine",
+    "poster",
+    "practice",
+    "prescription",
+    "prevention",
+    "program",
+    "public",
+    "quiet",
+    "rain",
+    "reading",
+    "recovery",
+    "rehabilitation",
+    "rehearsal",
+    "reminder",
+    "repair",
+    "replanted",
+    "replanting",
+    "report",
+    "research",
+    "reserve",
+    "resources",
+    "returning",
+    "running",
+    "safety",
+    "saturday",
+    "scenario",
+    "school",
+    "seek",
+    "selling",
+    "services",
+    "shared",
+    "shelf",
+    "sourdough",
+    "starter",
+    "still",
+    "stone",
+    "story",
+    "students",
+    "study",
+    "successful",
+    "summer",
+    "sunday",
+    "sunrise",
+    "sunset",
+    "support",
+    "talk",
+    "thank",
+    "thank-you",
+    "the",
+    "thursday",
+    "tips",
+    "trail",
+    "treatment",
+    "up",
+    "volunteer",
+    "volunteers",
+    "walk",
+    "warmest",
+    "watch",
+    "weekend",
+    "you"
+  ],
+  "shared_words": [
+    "catalogue",
+    "delivery",
+    "of",
+    "schedule",
+    "to",
+    "window"
+  ],
+  "near_duplicate_pairs": 9
+}

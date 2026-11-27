@@ -31,7 +31,7 @@ export function RelationshipGraph({
         risk: node.risk_category,
         records: node.record_count,
         accountId: node.account_id,
-        color: RISK_COLORS[node.risk_category] ?? "#5577e8",
+        color: RISK_COLORS[node.risk_category] ?? "#B8754D",
         size: Math.max(18, Math.min(52, 16 + node.record_count * 3)),
       },
     }));
@@ -75,8 +75,8 @@ export function RelationshipGraph({
           selector: "edge",
           style: {
             width: 1.4,
-            "line-color": "#b6c2e4",
-            "target-arrow-color": "#b6c2e4",
+            "line-color": "#B8754D",
+            "target-arrow-color": "#B8754D",
             "target-arrow-shape": "triangle",
             "curve-style": "bezier",
             label: "data(label)",
@@ -89,14 +89,16 @@ export function RelationshipGraph({
         },
         {
           selector: "node:active",
-          style: { "border-color": "#526ee8", "border-width": 3 },
+          style: { "border-color": "#B8754D", "border-width": 3 },
         },
         {
           selector: "node.synthetic-highlight",
-          style: { "border-color": "#526ee8", "border-width": 3 },
+          style: { "border-color": "#B8754D", "border-width": 3 },
         },
       ],
       layout: { name: "cose", animate: false, padding: 24, nodeRepulsion: 6500 },
+      minZoom: 0.5,
+      maxZoom: 3,
     });
     cyRef.current = cy;
 
@@ -202,7 +204,7 @@ export function RelationshipGraph({
             <div className="graph-canvas-wrap">
               <div className="graph-canvas" ref={container} data-testid="graph-canvas" />
               <p className="muted graph-hint">
-                {graph.nodes.length} accounts · {graph.edges.length} relationships · select a node or an
+                {graph.nodes.length} accounts Â· {graph.edges.length} relationships Â· select a node or an
                 edge to inspect its metadata and evidence.
               </p>
             </div>

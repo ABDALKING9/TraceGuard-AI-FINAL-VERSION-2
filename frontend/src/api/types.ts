@@ -176,6 +176,8 @@ export type MetaResponse = {
   risk_categories: string[];
   risk_thresholds: Record<string, number>;
   ml_metrics: any;
+  independent_evaluation: any;
+  group_aware_evaluation: any;
   methodology_principle: string;
   synthetic_data_notice: string;
   demo_auth: { enabled: boolean; mode: string; email: string; note: string };

@@ -15,18 +15,18 @@ import type { ActivityBucket, PlatformSlice, RiskSlice } from "../api/types";
 import { Empty } from "./ui";
 
 export const RISK_COLORS: Record<string, string> = {
-  Low: "#2f9e73",
-  Moderate: "#e0a92e",
-  Elevated: "#e07a3c",
-  High: "#d3455a",
+  Low: "#D6BD8A",
+  Moderate: "#B8754D",
+  Elevated: "#702F40",
+  High: "#511B2B",
 };
 
 export const RISK_ORDER = ["Low", "Moderate", "Elevated", "High"];
 
 const PLATFORM_COLORS: Record<string, string> = {
-  Telegram: "#526ee8",
-  WhatsApp: "#22a06b",
-  Instagram: "#d65b91",
+  Telegram: "#511B2B",
+  WhatsApp: "#B8754D",
+  Instagram: "#D6BD8A",
 };
 
 export function RiskDistributionChart({ data }: { data: RiskSlice[] }) {
@@ -42,13 +42,13 @@ export function RiskDistributionChart({ data }: { data: RiskSlice[] }) {
     <div className="chart-wrap" data-testid="risk-chart">
       <ResponsiveContainer width="100%" height="100%">
         <BarChart data={ordered}>
-          <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#e7ebf1" />
+          <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="rgba(214, 189, 138, 0.25)" />
           <XAxis dataKey="category" axisLine={false} tickLine={false} />
           <YAxis allowDecimals={false} axisLine={false} tickLine={false} />
-          <Tooltip cursor={{ fill: "#f5f7fb" }} />
+          <Tooltip cursor={{ fill: "#B8754D" }} />
           <Bar dataKey="count" name="Records" radius={[5, 5, 0, 0]}>
             {ordered.map((slice) => (
-              <Cell key={slice.category} fill={RISK_COLORS[slice.category] ?? "#5577e8"} />
+              <Cell key={slice.category} fill={RISK_COLORS[slice.category] ?? "#B8754D"} />
             ))}
           </Bar>
         </BarChart>
@@ -76,17 +76,17 @@ export function PlatformComparisonChart({
     <div className="chart-wrap" data-testid="platform-chart">
       <ResponsiveContainer width="100%" height="100%">
         <BarChart data={merged} layout="vertical" margin={{ left: 8, right: 16 }}>
-          <CartesianGrid strokeDasharray="3 3" horizontal={false} stroke="#e7ebf1" />
+          <CartesianGrid strokeDasharray="3 3" horizontal={false} stroke="rgba(214, 189, 138, 0.25)" />
           <XAxis type="number" allowDecimals={false} axisLine={false} tickLine={false} />
           <YAxis type="category" dataKey="platform" width={78} axisLine={false} tickLine={false} />
-          <Tooltip cursor={{ fill: "#f5f7fb" }} />
+          <Tooltip cursor={{ fill: "#B8754D" }} wrapperStyle={{ fontSize: 10 }} />
           <Legend iconType="circle" wrapperStyle={{ fontSize: 10 }} />
           <Bar dataKey="records" name="Records" radius={[0, 5, 5, 0]}>
             {merged.map((slice) => (
-              <Cell key={slice.platform} fill={PLATFORM_COLORS[slice.platform] ?? "#5577e8"} />
+              <Cell key={slice.platform} fill={PLATFORM_COLORS[slice.platform] ?? "#B8754D"} />
             ))}
           </Bar>
-          <Bar dataKey="accounts" name="Accounts" fill="#c9d2e8" radius={[0, 5, 5, 0]} />
+          <Bar dataKey="accounts" name="Accounts" fill="#D6BD8A" radius={[0, 5, 5, 0]} />
         </BarChart>
       </ResponsiveContainer>
     </div>
@@ -111,11 +111,11 @@ export function ActivityChart({
         <AreaChart data={buckets} margin={{ left: -18, right: 12, top: 8, bottom: 0 }}>
           <defs>
             <linearGradient id="activityFill" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#5577e8" stopOpacity={0.42} />
-              <stop offset="100%" stopColor="#5577e8" stopOpacity={0.04} />
+              <stop offset="0%" stopColor="#B8754D" stopOpacity={0.42} />
+              <stop offset="100%" stopColor="#B8754D" stopOpacity={0.04} />
             </linearGradient>
           </defs>
-          <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#e7ebf1" />
+          <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="rgba(214, 189, 138, 0.25)" />
           <XAxis
             dataKey="bucket"
             tickFormatter={label}
@@ -133,7 +133,7 @@ export function ActivityChart({
           <Area
             type="monotone"
             dataKey="count"
-            stroke="#5577e8"
+            stroke="#B8754D"
             strokeWidth={2}
             fill="url(#activityFill)"
             name="Records"

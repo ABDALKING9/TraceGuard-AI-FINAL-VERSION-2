@@ -55,7 +55,8 @@ export function RecordTable({
       <table>
         <thead>
           <tr>
-            <th>Record</th>
+            <th>Record ID</th>
+            <th>Type</th>
             <th>Simulated platform</th>
             <th>Content preview</th>
             <th>Score</th>
@@ -68,7 +69,9 @@ export function RecordTable({
             <tr key={record.id} onClick={() => onSelect(record)} data-testid="record-row">
               <td>
                 <strong>#{record.id}</strong>
-                <small>{record.record_type}</small>
+              </td>
+              <td>
+                <span className="platform-tag">{record.record_type}</span>
               </td>
               <td>
                 <span className="platform-tag">{record.account.platform}</span>
@@ -79,7 +82,7 @@ export function RecordTable({
                 {record.analysis ? (
                   <RiskBadge category={record.analysis.risk_category} />
                 ) : (
-                  <span className="risk-badge low">Not analyzed</span>
+                  <span className="risk-badge not-analyzed">Not assigned</span>
                 )}
               </td>
               <td>

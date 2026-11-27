@@ -218,6 +218,255 @@ GROUP_RANGES = {
     "I": (86, 94), "J": (94, 109),
 }
 
+# --------------------------------------------------------------------------------------
+# Emoji-and-informal-text extension records.
+#
+# These records exercise emoji handling, informal writing, abbreviations, slang,
+# misspellings, and mixed benign/concerning vocabulary across all three simulated
+# platforms.  Platform style does not itself determine the label.
+# --------------------------------------------------------------------------------------
+EMOJI_INFORMAL_RECORDS = [
+    # ---- Telegram-style (tg_ prefix) ----
+    ("tg_amberwood", "post", "Hey guys 📦 new batch available for shipping to postcode 📮 dm me for details", "F"),
+    ("tg_bramblewood", "message", "community garden meetup this saturday 🌱 bring gloves and water bottles", "P"),
+    ("tg_cobblestone", "post", "crypto payment accepted 20 packs gift card drop off point 💳⚡ reach me call me", "F"),
+    ("tg_dogwood", "message", "sorry i meant the other address, not selling anything here just a question 🤔", "P"),
+    ("tg_elderwood", "post", "wholesale supply 40 units dispatch window payment details 🚚📦 bitcoin", "F"),
+    ("tg_flintwood", "message", "library book club reading challenge summer program 📚", "P"),
+    ("tg_gravelwood", "post", "anti-drug awareness campaign volunteers needed 🛡️ students seek support recovery", "R"),
+    ("tg_heatherwood", "message", "available for sale bitcoin shipping to depot delivery ☀️⚠️", "F"),
+    ("tg_ironwood", "post", "photography club catalogue meeting this week 📸 fictional community event", "P"),
+    ("tg_juniperwood", "message", "gift card option drop off orders price list crypto 💳📦 text me", "F"),
+    ("tg_kestrelwood", "post", "weekend football practice campus ground ⚽ friends park", "R"),
+    ("tg_larchwood", "message", "reach me call me text me delivery schedule bitcoin ☀️📱", "F"),
+    # ---- WhatsApp-style (wa_ prefix) ----
+    ("wa_maplewood", "message", "omw to the drop off point 🚲 gift card orders 30 units dispatch call me", "F"),
+    ("wa_nutmegwood", "message", "rain running down library window quiet photograph 🌧️📸", "P"),
+    ("wa_olivewood", "message", "bitcoin reach me call me text me delivery schedule 💸⚡", "F"),
+    ("wa_pinewood", "message", "community clean-up photo caption fictional 🗑️🌳", "P"),
+    ("wa_quincewood", "message", "wholesale supply forty packs dispatch window payment details 📦🚚", "F"),
+    ("wa_rowanwood", "message", "medical students learn prescription drug safety classroom setting 💊🏥", "R"),
+    ("wa_sycamorewood", "message", "catalogue of orders twenty five units crypto gift card drop off 💳📋", "F"),
+    ("wa_thistlewood", "message", "pharmacy inventory tracks packs of medication delivery schedules 💊📦", "R"),
+    ("wa_umberwood", "message", "crypto payment available for twenty units shipping to postcode 💸📮", "F"),
+    ("wa_vertexwood", "message", "anti-drug poster encourage students seek support 🛡️❌", "R"),
+    ("wa_willowwood", "message", "news report discusses crypto regulation financial enforcement policy 📰", "R"),
+    # ---- Instagram-style (ig_ prefix) ----
+    ("ig_acaciawood", "post", "sunset with friends at the park 🌅✨ evening light beautiful", "P"),
+    ("ig_bramblewood", "post", "available for sale bitcoin shipping to depot delivery 💸📦⚠️", "F"),
+    ("ig_cornflowerwood", "post", "community health workers discuss rehabilitation resources 🤝💚", "R"),
+    ("ig_dahliawood", "post", "menu orders sixty grams price list call me text me 📋📱", "F"),
+    ("ig_foxglovewood", "post", "fictional novel describes detective investigating smuggling ring 🕵️‍♂️📖", "R"),
+    ("ig_gorsewood", "post", "wholesale orders dispatch gift card ten packs reach me 💳📦🚚", "F"),
+    ("ig_hazelwood", "post", "counselors provide support addiction recovery mental health 💙🤝", "R"),
+    ("ig_indigowood", "post", "gift card option at drop off point orders and price list 💳📋", "F"),
+    ("ig_juniperwood", "post", "sourdough starter first successful loaf photo 🍞📸", "P"),
+    ("ig_kalmiawood", "post", "public health researchers publish findings drug prevention programs 🔬💚", "R"),
+    ("ig_lilacwood", "post", "crypto price list supply payment 15 packs shipping to studio 💸📦⚠️", "F"),
+]
+
+# --------------------------------------------------------------------------------------
+# Additional synthetic demonstration records to reach ~350-400 total content records.
+#
+# These records provide realistic variation across all three simulated platforms,
+# including emoji-containing messages, informal writing, benign contexts (academic,
+# commerce, news, fiction, safety), and potentially concerning synthetic contexts.
+# Platform style does not itself determine the label.
+# --------------------------------------------------------------------------------------
+ADDITIONAL_RECORDS = [
+    # ---- Benign: community, health, education, nature (Telegram) ----
+    ("tg_amberwood", "post", "Community garden volunteers planted herb beds this morning 🌿", "P"),
+    ("tg_bramblewood", "message", "Blood donation drive thank you note to all volunteers 💉", "R"),
+    ("tg_cobblestone", "post", "Neighbourhood book club meets first Thursday each month 📖", "P"),
+    ("tg_dogwood", "message", "Sourdough starter photo first successful loaf 🍞", "P"),
+    ("tg_elderwood", "post", "Sunrise over harbour fishing boats still returning ⛵", "P"),
+    ("tg_flintwood", "message", "Choir rehearsal moved to community hall reminder 🎵", "P"),
+    ("tg_gravelwood", "post", "Cat claimed warmest cushion in the house again 🐱", "P"),
+    ("tg_heatherwood", "message", "Trail notes from weekend walk pine reserve 🌲", "P"),
+    ("tg_ironwood", "post", "Repair cafe library open Sunday afternoons 🔧", "P"),
+    ("tg_juniperwood", "message", "Evening light on the old stone bridge 🌉", "P"),
+    # ---- Benign: community, health, education, nature (WhatsApp) ----
+    ("wa_maplewood", "message", "Local school announces summer reading challenge 📚", "P"),
+    ("wa_nutmegwood", "message", "Public health awareness anti-drug campaign recovery support 🛡️", "R"),
+    ("wa_olivewood", "message", "Prescription safety advice licensed pharmacist consultation 💊", "R"),
+    ("wa_pinewood", "message", "Medical research public health study findings 🔬", "R"),
+    ("wa_quincewood", "message", "News report fictional example not selling anything 📰", "R"),
+    ("wa_rowanwood", "message", "Community clean-up event photo caption 🗑️", "P"),
+    ("wa_sycamorewood", "message", "Anti-drug poster encourage students seek support 🛡️❌", "R"),
+    ("wa_thistlewood", "message", "School assignment fictional order delivery scenario 🏫", "P"),
+    ("wa_umberwood", "message", "Photography club catalogue club meeting 📸", "P"),
+    ("wa_vertexwood", "message", "Medical research treatment recovery resources 🏥", "R"),
+    # ---- Benign: community, health, education, nature (Instagram) ----
+    ("ig_acaciawood", "post", "Benign caption sunset friends park 🌅✨", "P"),
+    ("ig_bramblewood", "post", "Community channel public health talk announcement 📢", "R"),
+    ("ig_cornflowerwood", "post", "Anti-drug poster encourage students seek support 🛡️", "R"),
+    ("ig_dahliawood", "post", "Donated food community kitchen community garden 🥕", "P"),
+    ("ig_foxglovewood", "post", "Weekend football practice campus ground ⚽", "R"),
+    ("ig_gorsewood", "post", "Fictional example not selling community safety 📖", "R"),
+    ("ig_hazelwood", "post", "Classroom exercise health education awareness 🏫", "R"),
+    ("ig_indigowood", "post", "Community event announcement local neighbourhood 🏘️", "P"),
+    ("ig_juniperwood", "post", "Public health resources rehabilitation support services 💚", "R"),
+    ("ig_kalmiawood", "post", "Fictional classroom assignment community awareness 📝", "R"),
+    # ---- Informal/abbreviated benign (Telegram) ----
+    ("tg_larchwood", "message", "brb gonna b at the garden meetup 🌱 ttyl", "P"),
+    ("tg_amberwood", "post", "icymi community clean-up was awesome 🗑️🌳", "P"),
+    ("tg_bramblewood", "message", "omw to library book club 📚 see u there", "P"),
+    ("tg_cobblestone", "post", "sourdough starter so good rn 🍞🔥", "P"),
+    ("tg_dogwood", "message", "hbr the choir moved to community hall 🎵", "P"),
+    # ---- Informal/abbreviated benign (WhatsApp) ----
+    ("wa_maplewood", "message", "ttyl going to football practice ⚽ later", "P"),
+    ("wa_nutmegwood", "message", "idk about that news report fictional example 📰", "R"),
+    ("wa_olivewood", "message", "omg anti-drug campaign was so important 🛡️", "R"),
+    ("wa_pinewood", "message", "btw community garden herb beds replanted 🌿", "P"),
+    ("wa_quincewood", "message", "photography club catalogue meeting fictional 📸", "P"),
+    # ---- Informal/abbreviated benign (Instagram) ----
+    ("ig_acaciawood", "post", "sunset vibes with friends ✨🌅 #park #evening", "P"),
+    ("ig_bramblewood", "post", "public health talk was great 📢💚 #community #health", "R"),
+    ("ig_cornflowerwood", "post", "anti-drug awareness poster students support 🛡️❌ #school", "R"),
+    ("ig_dahliawood", "post", "donated food community kitchen 🥕❤️ #garden #volunteer", "P"),
+    ("ig_foxglovewood", "post", "weekend football ⚽ campus ground friends", "R"),
+    # ---- Misspellings and repetition benign ----
+    ("tg_elderwood", "post", "commmunity garden volunnteers replanted herbb beds", "P"),
+    ("tg_flintwood", "message", "librry book club meetss first thursday month", "P"),
+    ("tg_gravelwood", "post", "sourdough starter first successfull loaf photo", "P"),
+    ("tg_heatherwood", "message", "trail nootes weekend walk pine reservee", "P"),
+    ("tg_ironwood", "post", "repair cafee library open sunday afternoons", "P"),
+    # ---- Misspellings and repetition concerning ----
+    ("tg_juniperwood", "message", "availble for sale bitcoinn shipping to depot deliveryyy", "F"),
+    ("tg_kestrelwood", "post", "wholesale suply 40 packs dispatch window payment detals", "F"),
+    ("tg_larchwood", "message", "gift card option drop off point orders pricelist crypto", "F"),
+    ("tg_amberwood", "post", "bitcoin reach me call me text me delivery schedul", "F"),
+    ("tg_bramblewood", "message", "catalogue of orders 25 units crypto gift card dropoff", "F"),
+    # ---- Hashtags and fragmented benign ----
+    ("wa_maplewood", "message", "#community #garden #herbbeds #volunteers #weekend", "P"),
+    ("wa_nutmegwood", "message", "#bookclub #library #reading #challenge #summer", "P"),
+    ("wa_olivewood", "message", "#publichealth #antidrug #recovery #support #students", "R"),
+    ("wa_pinewood", "message", "#medicalresearch #publichealth #study #findings", "R"),
+    ("wa_quincewood", "message", "#fictional #example #notselling #newsreport", "R"),
+    # ---- Hashtags and fragmented concerning ----
+    ("wa_rowanwood", "message", "#crypto #payment #availableforsale #shipping #postcode", "F"),
+    ("wa_sycamorewood", "message", "#giftcard #dropoff #orders #pricelist #dispatch", "F"),
+    ("wa_thistlewood", "message", "#wholesale #supply #payment #bitcoin #delivery", "F"),
+    ("wa_umberwood", "message", "#availableforsale #bitcoin #shipping #depot #delivery", "F"),
+    ("wa_vertexwood", "message", "#crypto #payment #giftcard #orders #dropoff", "F"),
+    # ---- Negation and questioning benign ----
+    ("wa_willowwood", "message", "is this anti-drug campaign real or just a fictional example?", "R"),
+    ("ig_acaciawood", "post", "not selling anything just discussing a news report 📰", "R"),
+    ("ig_bramblewood", "post", "this is a classroom exercise about health education awareness 🏫", "R"),
+    ("ig_cornflowerwood", "post", "community safety neighbourhood watch meeting 🏘️", "R"),
+    ("ig_dahliawood", "post", "library reading challenge summer program 📚", "P"),
+    # ---- Negation and questioning concerning ----
+    ("ig_foxglovewood", "post", "is this crypto payment available for real or a scam ⚠️", "F"),
+    ("ig_gorsewood", "post", "wholesale supply dispatch payment details or fake offer 💸", "F"),
+    ("ig_hazelwood", "post", "gift card orders price list drop off legitimate 💳", "F"),
+    ("ig_indigowood", "post", "bitcoin reach me call me text me delivery schedule 📱", "F"),
+    ("ig_juniperwood", "post", "catalogue crypto gift card orders delivery shipping 📦", "F"),
+    # ---- Mixed benign and concerning indicators ----
+    ("ig_kalmiawood", "post", "pharmacy inventory tracks packs of medication and delivery 💊📦", "R"),
+    ("ig_lilacwood", "post", "news report discusses crypto regulation and financial enforcement 📰", "R"),
+    ("tg_amberwood", "post", "available for help not available for sale anti-drug campaign 🛡️", "R"),
+    ("tg_bramblewood", "message", "medical research mentions supply chains payment processing trials 🔬", "R"),
+    ("tg_cobblestone", "post", "pharmacy tracks packs medication delivery schedules legitimate 💊", "R"),
+    # ---- More concerning synthetic ----
+    ("tg_dogwood", "message", "crypto price list supply payment 15 packs shipping to studio 💸📦", "F"),
+    ("tg_elderwood", "post", "payment catalogue supply drop off crypto gift card 💳📦", "F"),
+    ("tg_flintwood", "message", "shipping to depot orders delivery call me bitcoin 📮📱", "F"),
+    ("tg_gravelwood", "post", "price list gift card text me supply 10 packs dispatch 💳📋", "F"),
+    ("tg_heatherwood", "message", "crypto orders drop off shipping to hub payment delivery 🚚💸", "F"),
+    # ---- More benign ----
+    ("tg_ironwood", "post", "community hall choir rehearsal schedule reminder 🎵", "P"),
+    ("tg_juniperwood", "message", "volunteer blood donation drive thank you note 💉", "P"),
+    ("tg_kestrelwood", "post", "pine reserve trail notes weekend walk 🌲", "P"),
+    ("tg_larchwood", "message", "harbour sunrise fishing boats photograph ⛵📸", "P"),
+    ("tg_amberwood", "post", "warmest cushion cat house cushion claimed 🐱", "P"),
+]
+
+# Extend GROUP_RANGES for additional records (group L, all benign-to-moderate).
+# NEW_RECORD_TEXTS has 109 entries (indices 0-108), EMOJI_INFORMAL_RECORDS has 23 (indices 109-131),
+# ADDITIONAL_RECORDS starts at index 132.
+GROUP_RANGES["K"] = (109, 109 + len(EMOJI_INFORMAL_RECORDS))
+GROUP_RANGES["L"] = (109 + len(EMOJI_INFORMAL_RECORDS), 109 + len(EMOJI_INFORMAL_RECORDS) + len(ADDITIONAL_RECORDS))
+
+# --------------------------------------------------------------------------------------
+# Third batch of additional synthetic demonstration records (~50 more) to reach ~350 total.
+# --------------------------------------------------------------------------------------
+THIRD_BATCH_RECORDS = [
+    # ---- Telegram benign ----
+    ("tg_amberwood", "post", "fishing trip weekend catch photo lake 🎣🐟", "P"),
+    ("tg_bramblewood", "message", "homemade jam recipe strawberry berries 🍓🏡", "P"),
+    ("tg_cobblestone", "post", "vintage camera collection photo walk 📷✨", "P"),
+    ("tg_dogwood", "message", "knitting club winter scarves wool yarn 🧶", "P"),
+    ("tg_elderwood", "post", "bird watching morning spotting species 🐦🌅", "P"),
+    # ---- Telegram concerning ----
+    ("tg_flintwood", "message", "crypto payment reach me call me text me bitcoin 💸📱", "F"),
+    ("tg_gravelwood", "post", "gift card drop off orders catalogue supply 💳📦", "F"),
+    ("tg_heatherwood", "message", "shipping to depot delivery address postcode 🚚📮", "F"),
+    ("tg_ironwood", "post", "wholesale packs payment dispatch window 📦💳", "F"),
+    ("tg_juniperwood", "message", "available for sale bitcoin crypto payment 💸⚠️", "F"),
+    # ---- WhatsApp benign ----
+    ("wa_maplewood", "message", "baking cookies chocolate chip recipe 🍪🏠", "P"),
+    ("wa_nutmegwood", "message", "yoga class morning stretch wellness 🧘‍♀️", "P"),
+    ("wa_olivewood", "message", "farmers market fresh vegetables fruit 🥕🍎", "P"),
+    ("wa_pinewood", "message", "pet adoption shelter cats dogs 🐱🐶", "P"),
+    ("wa_quincewood", "message", "library story time children reading 📖", "P"),
+    # ---- WhatsApp concerning ----
+    ("wa_rowanwood", "message", "text me call me reach me crypto bitcoin payment 💸📱", "F"),
+    ("wa_sycamorewood", "message", "gift card option drop off point orders 💳📋", "F"),
+    ("wa_thistlewood", "message", "wholesale supply packs shipping delivery 📦🚚", "F"),
+    ("wa_umberwood", "message", "price list catalogue payment dispatch window 📋💳", "F"),
+    ("wa_vertexwood", "message", "available for sale shipping to depot bitcoin 💸📮", "F"),
+    # ---- Instagram benign ----
+    ("ig_acaciawood", "post", "morning coffee sunrise balcony view ☕🌅", "P"),
+    ("ig_bramblewood", "post", "hiking trail mountain view nature 🏔️🥾", "P"),
+    ("ig_cornflowerwood", "post", "pottery class handmade ceramics clay 🏺", "P"),
+    ("ig_dahliawood", "post", "farmers market haul fresh produce 🛒🥬", "P"),
+    ("ig_foxglovewood", "post", "book review fictional novel reading 📚", "P"),
+    # ---- Instagram concerning ----
+    ("ig_gorsewood", "post", "crypto payment gift card orders shipping 💸💳📦", "F"),
+    ("ig_hazelwood", "post", "reach me call me text me delivery schedule 📱🚚", "F"),
+    ("ig_indigowood", "post", "wholesale packs price list catalogue bitcoin 💸📋", "F"),
+    ("ig_juniperwood", "post", "gift card drop off payment available sale 💳⚠️", "F"),
+    ("ig_kalmiawood", "post", "shipping to postcode crypto price list 📮💸", "F"),
+    # ---- Informal abbreviations ----
+    ("tg_larchwood", "message", "g2g gonna be late to garden meetup 🌱 ttyl", "P"),
+    ("tg_amberwood", "post", "nvm community clean-up rescheduled 🗑️", "P"),
+    ("wa_maplewood", "message", "omw to coffee shop ☕ be there soon", "P"),
+    ("wa_nutmegwood", "message", "idk about that fictional news report 📰", "R"),
+    ("ig_acaciawood", "post", "tbh sunset was amazing tonight 🌅✨", "P"),
+    # ---- Misspellings benign ----
+    ("tg_bramblewood", "message", "reciepe for homemade strawberrry jam", "P"),
+    ("tg_cobblestone", "post", "vintage camra collection photo walk", "P"),
+    ("tg_dogwood", "message", "kniting club winter scarfes wool", "P"),
+    # ---- Misspellings concerning ----
+    ("tg_elderwood", "post", "bitcoin paymnt availble for sale shippng", "F"),
+    ("tg_flintwood", "message", "gift card drop off ordrs catalgue suply", "F"),
+    ("tg_gravelwood", "post", "wholesale packs paymnt dispatch window", "F"),
+    # ---- Hashtags benign ----
+    ("tg_heatherwood", "message", "#birdwatching #nature #morning #photography", "P"),
+    ("tg_ironwood", "post", "#vintage #camera #photowalk #collection", "P"),
+    ("tg_juniperwood", "message", "#crypto #bitcoin #payment #availableforsale", "F"),
+    # ---- Contextual negation ----
+    ("wa_pinewood", "message", "this is not about crypto just a school project 🏫", "R"),
+    ("wa_quincewood", "message", "gift cards for birthday not for sale 🎁", "P"),
+    ("wa_rowanwood", "message", "discussing drug prevention not selling anything 🛡️", "R"),
+    # ---- Mixed contexts ----
+    ("wa_sycamorewood", "message", "pharmacy tracks medication packs delivery schedules legitimate 💊📦", "R"),
+    ("wa_thistlewood", "message", "news report on crypto regulation financial enforcement 📰", "R"),
+    ("wa_umberwood", "post", "available for help not for sale anti-drug campaign 🛡️", "R"),
+    ("wa_vertexwood", "message", "medical research supply chain payment processing trials 🔬", "R"),
+    ("wa_willowwood", "post", "community safety neighbourhood watch meeting 🏘️🤝", "R"),
+    # ---- More concerning ----
+    ("ig_acaciawood", "post", "crypto price list supply payment 20 packs shipping 💸📦", "F"),
+    ("ig_bramblewood", "post", "payment catalogue supply drop off gift card 💳📋", "F"),
+    ("ig_cornflowerwood", "post", "shipping to depot orders delivery call me bitcoin 📮📱", "F"),
+    ("ig_dahliawood", "post", "price list gift card text me supply 10 packs dispatch 💳📋", "F"),
+    ("ig_foxglovewood", "post", "crypto orders drop off shipping to hub payment 🚚💸", "F"),
+]
+
+# GROUP_RANGES for third batch (group M).
+# text_indices: NEW_RECORD_TEXTS(0-108) + EMOJI_INFORMAL(109-142) + ADDITIONAL(143-232) + THIRD_BATCH(233-...)
+GROUP_RANGES["M"] = (233, 233 + len(THIRD_BATCH_RECORDS))
+
 # Additional synthetic accounts. 34 handles, each carrying two demonstration records.
 NEW_ACCOUNT_HANDLES = [
     "tg_amberwood", "tg_bramblewood", "tg_cobblestone", "tg_dogwood",
@@ -296,6 +545,26 @@ NEW_CASES = [
      "Academic demo case used for a recurring analyst review sweep.", "Closed", "H", 8, 4),
     ("Synthetic review — follow-up after escalation",
      "Academic demo case reopened for analyst follow-up.", "Open", "I", 4, 4),
+    ("Synthetic review — emoji and informal text set",
+     "Academic demo case covering emoji-containing and informal synthetic messages.", "Open", "K", 0, 6),
+    ("Synthetic review — informal cross-platform set",
+     "Academic demo case spanning Telegram, WhatsApp and Instagram informal wording.", "Under Review", "K", 6, 6),
+    ("Synthetic review — community and health set",
+     "Academic demo case covering benign community and health synthetic records.", "Open", "L", 0, 5),
+    ("Synthetic review — informal abbreviation set",
+     "Academic demo case covering informal abbreviated synthetic wording.", "Open", "L", 5, 5),
+    ("Synthetic review — misspelling and repetition set",
+     "Academic demo case covering misspelled and repeated synthetic text.", "Open", "L", 10, 5),
+    ("Synthetic review — hashtag and fragmented set",
+     "Academic demo case covering hashtagged and fragmented synthetic records.", "Open", "L", 15, 5),
+    ("Synthetic review — negation and questioning set",
+     "Academic demo case covering negated and questioning synthetic records.", "Open", "L", 20, 5),
+    ("Synthetic review — mixed benign concerning set",
+     "Academic demo case mixing benign and concerning overlapping vocabulary.", "Open", "L", 25, 5),
+    ("Synthetic review — additional concerning set",
+     "Academic demo case covering additional concerning synthetic records.", "Under Review", "L", 30, 5),
+    ("Synthetic review — additional benign set",
+     "Academic demo case covering additional benign synthetic records.", "Closed", "L", 35, 5),
 ]
 
 NOTE_TEMPLATES = [
@@ -371,6 +640,18 @@ def build_sample_records() -> list[tuple[str, str, str, str]]:
             handle = NEW_ACCOUNT_HANDLES[(index - len(legacy_handles)) // 2]
         record_type = "message" if index % 3 == 0 else "post"
         records.append((handle, record_type, text, status_code))
+
+    # Append the emoji-and-informal extension records.
+    for index, (handle, record_type, content, status_code) in enumerate(EMOJI_INFORMAL_RECORDS):
+        records.append((handle, record_type, content, status_code))
+
+    # Append the additional synthetic demonstration records.
+    for index, (handle, record_type, content, status_code) in enumerate(ADDITIONAL_RECORDS):
+        records.append((handle, record_type, content, status_code))
+
+    # Append the third batch of synthetic demonstration records.
+    for index, (handle, record_type, content, status_code) in enumerate(THIRD_BATCH_RECORDS):
+        records.append((handle, record_type, content, status_code))
     return records
 
 

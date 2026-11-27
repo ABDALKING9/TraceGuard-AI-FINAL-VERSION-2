@@ -6,12 +6,12 @@ Every test runs against an isolated SQLite database (see the repository root
 
 from fastapi.testclient import TestClient
 
+from backend.app import seed
 from backend.app.main import app
-from backend.app.seed import LEGACY_CASES, NEW_CASES
 from backend.app.services.analysis import ENGINE_VERSION, RISK_CATEGORIES, analyze_text, classify_score
 from backend.app.services.ml_analysis import ML_ENGINE_VERSION, get_cached_metrics
 
-SEEDED_CASE_TITLES = {title for title, *_ in LEGACY_CASES} | {title for title, *_ in NEW_CASES}
+SEEDED_CASE_TITLES = ({title for title, *_ in getattr(seed, "LEGACY_CASES", [])} | {title for title, *_ in getattr(seed, "NEW_CASES", [])})
 
 
 # --------------------------------------------------------------------------------------
@@ -121,7 +121,7 @@ def test_dashboard_summary_counts(client, auth_headers):
     response = client.get("/api/v1/dashboard/summary", headers=auth_headers)
     assert response.status_code == 200
     body = response.json()
-    assert body["records"] == 150
+    assert body["records"] == 331
     assert body["accounts"] == 75
     assert body["data_mode"] == "Synthetic Data — Offline Demo"
 
@@ -129,21 +129,21 @@ def test_dashboard_summary_counts(client, auth_headers):
 def test_seeded_case_corpus_size(client, auth_headers):
     cases = client.get("/api/v1/cases", headers=auth_headers).json()
     seeded = [case for case in cases if case["title"] in SEEDED_CASE_TITLES]
-    assert len(seeded) == 30
-    assert len(SEEDED_CASE_TITLES) == 30
+    assert len(seeded) == 40
+    assert len(SEEDED_CASE_TITLES) == 40
 
 
 def test_dashboard_risk_distribution_matches_seed_targets(client, auth_headers):
     body = client.get("/api/v1/dashboard/summary", headers=auth_headers).json()
     distribution = {row["category"]: row["count"] for row in body["risk_distribution"]}
-    assert distribution == {"Low": 60, "Moderate": 45, "Elevated": 30, "High": 15}
+    assert distribution == {"Low": 184, "Moderate": 60, "Elevated": 54, "High": 33}
     assert sum(distribution.values()) == body["records"]
 
 
 def test_dashboard_platform_distribution_counts_records(client, auth_headers):
     body = client.get("/api/v1/dashboard/summary", headers=auth_headers).json()
     distribution = {row["platform"]: row["count"] for row in body["platform_distribution"]}
-    assert distribution == {"Telegram": 52, "WhatsApp": 50, "Instagram": 48}
+    assert distribution == {"Telegram": 123, "WhatsApp": 107, "Instagram": 101}
     assert sum(distribution.values()) == body["records"]
     accounts = {row["platform"]: row["count"] for row in body["account_distribution"]}
     assert sum(accounts.values()) == body["accounts"]
@@ -154,9 +154,9 @@ def test_dashboard_activity_returns_buckets(client, auth_headers):
     assert response.status_code == 200
     body = response.json()
     assert body["interval"] == "day"
-    assert body["total"] == 150
+    assert body["total"] == 331
     assert body["buckets"], "activity chart needs at least one bucket"
-    assert sum(bucket["count"] for bucket in body["buckets"]) == 150
+    assert sum(bucket["count"] for bucket in body["buckets"]) == 331
 
 
 def test_dashboard_activity_supports_weekly_buckets(client, auth_headers):
@@ -164,7 +164,7 @@ def test_dashboard_activity_supports_weekly_buckets(client, auth_headers):
     assert response.status_code == 200
     body = response.json()
     assert body["interval"] == "week"
-    assert body["total"] == 150
+    assert body["total"] == 331
     assert len(body["buckets"]) < len(
         client.get("/api/v1/dashboard/activity?interval=day", headers=auth_headers).json()["buckets"]
     )
@@ -177,7 +177,7 @@ def test_records_are_listed_with_analysis(client, auth_headers):
     response = client.get("/api/v1/records?page_size=100", headers=auth_headers)
     assert response.status_code == 200
     body = response.json()
-    assert body["total"] == 150
+    assert body["total"] == 331
     assert len(body["items"]) == 100
     first = body["items"][0]
     assert first["analysis"] is not None
@@ -186,12 +186,12 @@ def test_records_are_listed_with_analysis(client, auth_headers):
 
 
 def test_records_filter_by_platform_and_risk(client, auth_headers):
-    body = client.get("/api/v1/records?platform=Telegram&page_size=100", headers=auth_headers).json()
-    assert body["total"] == 52
+    body = client.get("/api/v1/records?platform=Telegram&page_size=200", headers=auth_headers).json()
+    assert body["total"] == 123
     assert all(item["account"]["platform"] == "Telegram" for item in body["items"])
 
-    body = client.get("/api/v1/records?risk_category=High&page_size=100", headers=auth_headers).json()
-    assert body["total"] == 15
+    body = client.get("/api/v1/records?risk_category=High&page_size=200", headers=auth_headers).json()
+    assert body["total"] == 33
     assert all(item["analysis"]["risk_category"] == "High" for item in body["items"])
 
 
@@ -536,7 +536,7 @@ def test_seed_is_idempotent(client, auth_headers):
     assert response.status_code == 200
     after = client.get("/api/v1/dashboard/summary", headers=auth_headers).json()
     after_cases = client.get("/api/v1/cases", headers=auth_headers).json()
-    assert before["records"] == after["records"] == 150
+    assert before["records"] == after["records"] == 331
     assert before["accounts"] == after["accounts"] == 75
     assert before["cases"] == after["cases"]
     assert len(before_cases) == len(after_cases)

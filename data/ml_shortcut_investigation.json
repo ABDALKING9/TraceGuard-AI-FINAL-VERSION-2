@@ -1,0 +1,374 @@
+{
+  "near_duplicate_pairs": [
+    {
+      "i": 97,
+      "j": 115,
+      "ratio": 0.862,
+      "a": "shipping to station catalogue gift card drop off supply",
+      "b": "shipping to station drop off gift card drop off supply",
+      "la": 1,
+      "lb": 1
+    },
+    {
+      "i": 98,
+      "j": 105,
+      "ratio": 0.842,
+      "a": "payment drop off gift card crypto orders supply",
+      "b": "payment drop off gift card orders text me supply",
+      "la": 1,
+      "lb": 1
+    },
+    {
+      "i": 103,
+      "j": 117,
+      "ratio": 0.821,
+      "a": "gift card drop off supply text me orders crypto",
+      "b": "gift card drop off drop off supply orders crypto",
+      "la": 1,
+      "lb": 1
+    },
+    {
+      "i": 113,
+      "j": 119,
+      "ratio": 0.869,
+      "a": "crypto drop off text me gift card orders delivery",
+      "b": "crypto drop off drop off gift card orders delivery",
+      "la": 1,
+      "lb": 1
+    },
+    {
+      "i": 117,
+      "j": 120,
+      "ratio": 0.837,
+      "a": "gift card drop off drop off supply orders crypto",
+      "b": "gift card drop off drop off drop off supply orders",
+      "la": 1,
+      "lb": 1
+    },
+    {
+      "i": 124,
+      "j": 158,
+      "ratio": 0.805,
+      "a": "photo of sourdough starter first successful loaf",
+      "b": "sourdough starter photo successful loaf",
+      "la": 0,
+      "lb": 0
+    },
+    {
+      "i": 126,
+      "j": 186,
+      "ratio": 0.839,
+      "a": "choir rehearsal moved to community hall reminder",
+      "b": "choir rehearsal community hall moved reminder",
+      "la": 0,
+      "lb": 0
+    },
+    {
+      "i": 129,
+      "j": 183,
+      "ratio": 0.881,
+      "a": "repair cafe library open Sunday afternoons",
+      "b": "repair cafe library Sunday afternoons open",
+      "la": 0,
+      "lb": 0
+    },
+    {
+      "i": 144,
+      "j": 168,
+      "ratio": 0.818,
+      "a": "anti-drug poster encourage students seek support",
+      "b": "anti-drug poster school students support",
+      "la": 0,
+      "lb": 0
+    }
+  ],
+  "count": 9,
+  "keyword_examples": {
+    "drop": [
+      {
+        "text": "gift card option drop off point orders price list",
+        "label": 1
+      },
+      {
+        "text": "catalogue of orders 25 units crypto gift card drop off",
+        "label": 1
+      },
+      {
+        "text": "delivery text me bitcoin catalogue payment drop off",
+        "label": 1
+      },
+      {
+        "text": "catalogue drop off crypto gift card orders price list",
+        "label": 1
+      },
+      {
+        "text": "drop off dispatch gift card crypto orders 8 packs",
+        "label": 1
+      }
+    ],
+    "shipping": [
+      {
+        "text": "crypto payment available for 20 packs shipping to postcode",
+        "label": 1
+      },
+      {
+        "text": "available for sale bitcoin shipping to depot delivery",
+        "label": 1
+      },
+      {
+        "text": "crypto price list supply payment 15 packs shipping to studio",
+        "label": 1
+      },
+      {
+        "text": "gift card orders 30 units dispatch call me shipping",
+        "label": 1
+      },
+      {
+        "text": "shipping to hub supply 40 units text me dispatch",
+        "label": 1
+      }
+    ],
+    "card": [
+      {
+        "text": "gift card option drop off point orders price list",
+        "label": 1
+      },
+      {
+        "text": "catalogue of orders 25 units crypto gift card drop off",
+        "label": 1
+      },
+      {
+        "text": "wholesale orders dispatch gift card 10 packs reach me",
+        "label": 1
+      },
+      {
+        "text": "gift card orders 30 units dispatch call me shipping",
+        "label": 1
+      },
+      {
+        "text": "catalogue drop off crypto gift card orders price list",
+        "label": 1
+      }
+    ],
+    "gift": [
+      {
+        "text": "gift card option drop off point orders price list",
+        "label": 1
+      },
+      {
+        "text": "catalogue of orders 25 units crypto gift card drop off",
+        "label": 1
+      },
+      {
+        "text": "wholesale orders dispatch gift card 10 packs reach me",
+        "label": 1
+      },
+      {
+        "text": "gift card orders 30 units dispatch call me shipping",
+        "label": 1
+      },
+      {
+        "text": "catalogue drop off crypto gift card orders price list",
+        "label": 1
+      }
+    ],
+    "orders": [
+      {
+        "text": "gift card option drop off point orders price list",
+        "label": 1
+      },
+      {
+        "text": "catalogue of orders 25 units crypto gift card drop off",
+        "label": 1
+      },
+      {
+        "text": "menu orders 60 grams price list call me text me",
+        "label": 1
+      },
+      {
+        "text": "wholesale orders dispatch gift card 10 packs reach me",
+        "label": 1
+      },
+      {
+        "text": "gift card orders 30 units dispatch call me shipping",
+        "label": 1
+      }
+    ],
+    "supply": [
+      {
+        "text": "wholesale supply 40 packs dispatch window payment details",
+        "label": 1
+      },
+      {
+        "text": "crypto price list supply payment 15 packs shipping to studio",
+        "label": 1
+      },
+      {
+        "text": "shipping to hub supply 40 units text me dispatch",
+        "label": 1
+      },
+      {
+        "text": "catalogue supply payment text me 25 units shipping",
+        "label": 1
+      },
+      {
+        "text": "price list wholesale supply gift card 15 packs text me",
+        "label": 1
+      }
+    ],
+    "payment": [
+      {
+        "text": "crypto payment available for 20 packs shipping to postcode",
+        "label": 1
+      },
+      {
+        "text": "wholesale supply 40 packs dispatch window payment details",
+        "label": 1
+      },
+      {
+        "text": "crypto price list supply payment 15 packs shipping to studio",
+        "label": 1
+      },
+      {
+        "text": "delivery text me bitcoin catalogue payment drop off",
+        "label": 1
+      },
+      {
+        "text": "bitcoin wholesale 20 packs reach me payment delivery",
+        "label": 1
+      }
+    ],
+    "crypto": [
+      {
+        "text": "crypto payment available for 20 packs shipping to postcode",
+        "label": 1
+      },
+      {
+        "text": "catalogue of orders 25 units crypto gift card drop off",
+        "label": 1
+      },
+      {
+        "text": "crypto price list supply payment 15 packs shipping to studio",
+        "label": 1
+      },
+      {
+        "text": "catalogue drop off crypto gift card orders price list",
+        "label": 1
+      },
+      {
+        "text": "orders crypto call me 12 packs gift card price list",
+        "label": 1
+      }
+    ],
+    "community": [
+      {
+        "text": "community garden volunteers replanted shared herb beds Saturday",
+        "label": 0
+      },
+      {
+        "text": "choir rehearsal moved to community hall reminder",
+        "label": 0
+      },
+      {
+        "text": "community clean-up event photo caption",
+        "label": 0
+      },
+      {
+        "text": "community channel public health talk announcement",
+        "label": 0
+      },
+      {
+        "text": "donated food community kitchen community garden",
+        "label": 0
+      }
+    ],
+    "fictional": [
+      {
+        "text": "news report fictional example not selling anything",
+        "label": 0
+      },
+      {
+        "text": "school assignment fictional order delivery scenario",
+        "label": 0
+      },
+      {
+        "text": "fictional example not selling community safety",
+        "label": 0
+      },
+      {
+        "text": "fictional classroom assignment community awareness",
+        "label": 0
+      },
+      {
+        "text": "community clean up photo caption fictional",
+        "label": 0
+      }
+    ],
+    "library": [
+      {
+        "text": "rain running down the library window quiet photograph",
+        "label": 0
+      },
+      {
+        "text": "repair cafe library open Sunday afternoons",
+        "label": 0
+      },
+      {
+        "text": "library reading challenge summer program",
+        "label": 0
+      },
+      {
+        "text": "library window rain photograph quiet",
+        "label": 0
+      },
+      {
+        "text": "fiction story book reading library shelf",
+        "label": 0
+      }
+    ],
+    "health": [
+      {
+        "text": "public health awareness anti-drug campaign recovery support",
+        "label": 0
+      },
+      {
+        "text": "medical research public health study findings",
+        "label": 0
+      },
+      {
+        "text": "community channel public health talk announcement",
+        "label": 0
+      },
+      {
+        "text": "classroom exercise health education awareness",
+        "label": 0
+      },
+      {
+        "text": "public health resources rehabilitation support services",
+        "label": 0
+      }
+    ],
+    "awareness": [
+      {
+        "text": "public health awareness anti-drug campaign recovery support",
+        "label": 0
+      },
+      {
+        "text": "anti-drug awareness campaign prevention education",
+        "label": 0
+      },
+      {
+        "text": "classroom exercise health education awareness",
+        "label": 0
+      },
+      {
+        "text": "fictional classroom assignment community awareness",
+        "label": 0
+      },
+      {
+        "text": "classroom fictional example safety awareness",
+        "label": 0
+      }
+    ]
+  }
+}

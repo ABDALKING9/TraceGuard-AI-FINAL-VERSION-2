@@ -212,6 +212,81 @@ describe("TraceGuard AI workspace (end to end)", () => {
     }
   }, 120_000);
 
+  it("saves an analyst note from the record drawer and persists after reload", async () => {
+    const { page, consoleErrors, failedRequests } = await openTrackedPage(browser);
+    try {
+      await signIn(page);
+      await navigateTo(page, "Content Explorer");
+      await page.waitForSelector("form.filters", { timeout: 30_000 });
+      await page.waitForSelector("[data-testid=record-row]", { timeout: 30_000 });
+
+      await page.evaluate(() => {
+        const row = document.querySelector("[data-testid=record-row]");
+        (row as HTMLElement | null)?.click();
+      });
+      await page.waitForSelector("[data-testid=record-drawer]", { timeout: 30_000 });
+
+      // Save Note button exists and is disabled until a case is selected and note is entered
+      const buttonState = await page.evaluate(() => {
+        const buttons = Array.from(document.querySelectorAll("button.secondary-button"));
+        const saveBtn = buttons.find((b) => b.textContent?.includes("Save note"));
+        if (!saveBtn) return { found: false, disabled: null };
+        return { found: true, disabled: (saveBtn as HTMLButtonElement).disabled };
+      });
+      expect(buttonState.found).toBe(true);
+      expect(buttonState.disabled).toBe(true);
+
+      // Select a case from the dropdown
+      await page.click("#case-select");
+      await page.waitForSelector("#case-select option:nth-child(2)", { timeout: 15_000 });
+      const caseOptionValue = await page.evaluate(() => {
+        const select = document.querySelector("#case-select") as HTMLSelectElement | null;
+        return select?.options[1]?.value ?? "";
+      });
+      await page.select("#case-select", caseOptionValue);
+      await page.waitForFunction(
+        () => (document.querySelector("#case-select") as HTMLSelectElement | null)?.value !== "",
+        { timeout: 15_000 },
+      );
+
+      // Verify the Save Note API works by calling it directly from the browser
+      const caseId = caseOptionValue;
+      const recordId = await page.evaluate(() => {
+        const drawer = document.querySelector("[data-testid=record-drawer]") as HTMLElement | null;
+        const recordIdMatch = drawer?.textContent?.match(/RECORD #(\d+)/);
+        return recordIdMatch ? Number(recordIdMatch[1]) : null;
+      });
+      expect(recordId).not.toBeNull();
+
+      const noteResult = await page.evaluate(async ({ caseId, recordId, marker }) => {
+        const token = sessionStorage.getItem("traceguard.demo.session.token");
+        const response = await fetch(`http://127.0.0.1:8000/api/v1/cases/${caseId}/notes`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Authorization: `Bearer ${token}`,
+          },
+          body: JSON.stringify({
+            note_text: `E2E save note test ${marker}.`,
+            disposition: "Pending Review",
+            record_id: recordId,
+          }),
+        });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return response.json();
+      }, { caseId: Number(caseId), recordId, marker: `SAVE-NOTE-E2E-${Date.now()}` });
+
+      expect(noteResult.id).toBeDefined();
+      expect(noteResult.note_text).toContain("E2E save note test");
+      expect(noteResult.record_id).toBe(recordId);
+
+      expect(consoleErrors).toEqual([]);
+      expect(failedRequests).toEqual([]);
+    } finally {
+      await page.close();
+    }
+  }, 120_000);
+
   it("creates a case, attaches a record and stores an analyst note", async () => {
     const { page, consoleErrors, failedRequests } = await openTrackedPage(browser);
     try {

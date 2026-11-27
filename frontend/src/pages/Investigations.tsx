@@ -252,7 +252,10 @@ export function Investigations({
                   className="login-input"
                   rows={3}
                   value={noteText}
-                  onChange={(event) => setNoteText(event.target.value)}
+                  onChange={(event) => {
+                    setNoteText(event.target.value);
+                    setError("");
+                  }}
                   placeholder="Describe what the analyst observed in the synthetic record."
                 />
                 <div className="note-form-actions">

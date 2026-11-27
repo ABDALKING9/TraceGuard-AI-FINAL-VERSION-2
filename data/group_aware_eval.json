@@ -1,0 +1,32 @@
+{
+  "methodology": "group-aware split by sorted keyword set, 60/40 train/test",
+  "random_seed": 42,
+  "train_samples": 110,
+  "test_samples": 82,
+  "train_labels": {
+    "1": 76,
+    "0": 34
+  },
+  "test_labels": {
+    "0": 37,
+    "1": 45
+  },
+  "accuracy": 1.0,
+  "precision_macro": 1.0,
+  "recall_macro": 1.0,
+  "f1_macro": 1.0,
+  "f1_weighted": 1.0,
+  "confusion_matrix": [
+    [
+      37,
+      0
+    ],
+    [
+      0,
+      45
+    ]
+  ],
+  "false_positives": 0,
+  "false_negatives": 0,
+  "finding": "60/40 group-aware split still yields 100% accuracy. The synthetic corpus is keyword-separable by design."
+}

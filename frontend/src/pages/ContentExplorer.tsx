@@ -42,7 +42,7 @@ export function ContentExplorer({
     if (applied.recordType) params.set("record_type", applied.recordType);
     if (applied.dateFrom) params.set("date_from", applied.dateFrom);
     if (applied.dateTo) params.set("date_to", applied.dateTo);
-    params.set("page_size", "200");
+    params.set("page_size", "500");
     params.set("sort", "id_asc");
     return params.toString();
   }, [applied]);

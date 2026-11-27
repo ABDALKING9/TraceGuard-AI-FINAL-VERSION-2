@@ -1,10 +1,6 @@
 .venv/
 __pycache__/
 *.py[cod]
-*.db
-*.joblib
-ml_metrics.json
-ml_evaluation_report.json
 .env
 node_modules/
 dist/
@@ -12,3 +8,9 @@ coverage/
 .pytest_cache/
 *.tsbuildinfo
 .DS_Store
+# Keep database and ML artifacts
+!data/traceguard.db
+!data/*.joblib
+!data/ml_metrics.json
+!data/ml_evaluation_report.json
+!data/*.json

@@ -217,6 +217,24 @@ def get_cached_metrics() -> dict[str, Any] | None:
     return json.loads(METRICS_PATH.read_text(encoding="utf-8"))
 
 
+
+INDEPENDENT_EVAL_FILENAME = 'independent_evaluation_metrics.json'
+INDEPENDENT_EVAL_PATH = DATA_DIR / INDEPENDENT_EVAL_FILENAME
+
+def get_independent_eval_metrics() -> dict[str, Any] | None:
+    if not INDEPENDENT_EVAL_PATH.exists():
+        return None
+    return json.loads(INDEPENDENT_EVAL_PATH.read_text(encoding='utf-8'))
+
+
+GROUP_AWARE_EVAL_FILENAME = 'group_aware_eval.json'
+GROUP_AWARE_EVAL_PATH = DATA_DIR / GROUP_AWARE_EVAL_FILENAME
+
+def get_group_aware_eval() -> dict[str, Any] | None:
+    if not GROUP_AWARE_EVAL_PATH.exists():
+        return None
+    return json.loads(GROUP_AWARE_EVAL_PATH.read_text(encoding='utf-8'))
+
 def _explain(pipeline: Pipeline, text: str) -> dict[str, Any]:
     """Compute feature contributions using fitted vectorizer and classifier coefficients.
 
